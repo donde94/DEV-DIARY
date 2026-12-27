@@ -1,0 +1,29 @@
+I'm building a 100% free AI stack at home all offline and 0€ costs. 
+I hate AI costs and how I need to monitor token usage and limit many actions which prevent experimentation. 
+ChatGPT Plus spent 93% of week tokens with a few meshes only since it just could not get them right and always had adjustments.
+Technically that cost me over 5€ for two meshes and a failed SpriteFX system still not usable and I dont want to adjust it anymore because of that.
+If you count it like 24€ /4 weeks so 6€ /1 week of tokens.
+
+- Qwen4 35B: free LLM with Chat interface(Magnitude)
+- TRELLIS.2: free 3D model generator
+- Z-Image: free image generator
+
+In practice, I should be able to make whatever I want with no token limits and no usage caps. 
+The quality won't match the biggest models from the biggest companies, but this is free and runs on my own PC, even without an internet connection.
+
+On top of that I use Claude. Right now it's installing the stack and building small tools for it. 
+I already made multiple software and small games and many tools for UE and even could make plugins, made my website and hosting it etc all in 3 weeks.
+For me personally this is the smartest way to use AI I can think of and most likely when these models get better I dont even need to pay even for Claude anymore.
+
+That costs me about €20 a month and I still have 1 week left from my subscription. 
+ChatGPT is 24€ also, but it was just a test and I am admitting my failure with that experiment and I have not produced anything usable with it yet(4 days since I bought).
+
+I've also learned that AI can be a huge money pit. I'm sure these companies have worked out exactly how to get the most money out of their users. 
+Some people spend alot every month on their AI stack and still get the same unfinished slop out, because they don't put any effort into it and researching alternatives.
+Some people have endless money, too. I don't, and I wouldn't want to spend it that way either.
+
+I probably won't use Qwen on my big UE5 project. But I might start something in Godot, give Qwen MCP access so it can control the project freely, and just prompt it without any limits.
+I want to see what kind of game I can make in, say, a week, when time is the only limit.
+
+It's more motivating to make a game when you know you'll never have to put money into it. 
+I could even give my games away for free, at least to begin with, since making them cost me €0 too.
